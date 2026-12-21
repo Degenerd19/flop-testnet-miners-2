@@ -2,7 +2,7 @@
   "network": "testnet",
   "updated_at": "2026-12-21T05:24:52Z",
   "indexer_url": "https://flopmesh.com",
-  "count": 403,
+  "count": 404,
   "miners": [
     {
       "name": "m01",
@@ -4023,6 +4023,18 @@
       "operator": "WonDwo",
       "miner": "5EPLK39ykb8VQPu8WJh8X9geMd5bXBqj6nsuWgpvh4Zmday6",
       "endpoint": "https://pro-s07-d.trenddddd.com:40063",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 1,
+      "recommendedEscrowFlop": 1,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
+      "name": "pro-s09",
+      "operator": "WonDwo",
+      "miner": "5GCTTyZ8c9YtQVddUKo5JLoCPhzp8XveXo7GEsAnaGoHgjeJ",
+      "endpoint": "https://pro-s09.trenddddd.com",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
       "minEscrowFlop": 1,
