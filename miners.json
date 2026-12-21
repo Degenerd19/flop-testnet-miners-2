@@ -435,7 +435,7 @@
       "minEscrowFlop": 0.5,
       "recommendedEscrowFlop": 1,
       "maxTurns": 1024,
-      "maxDurationSeconds": 1200,
+      "maxDurationSeconds": 1800,
       "offerOnly": false
     },
     {
@@ -448,19 +448,21 @@
       "minEscrowFlop": 0.5,
       "recommendedEscrowFlop": 1,
       "maxTurns": 1024,
-      "maxDurationSeconds": 1200
+      "maxDurationSeconds": 1200,
+      "offerOnly": false
     },
     {
       "name": "gridnode-m4",
       "operator": "gridnode-ops",
       "miner": "5EbeuenvxRg9vpnY8uYbGBWzMRqcmagQZ9Anpa7P4DT4zwv4",
       "endpoint": "https://m4.gridnode-ops.net",
-      "model": "qwen/qwen3-14b",
-      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "model": "qwen/qwen2.5-14b-instruct",
+      "modelHash": "0xbc9c24b9111f537af7734d1cacfde96350406d1b253f205defe35bc8c05f0b1a",
       "minEscrowFlop": 0.5,
       "recommendedEscrowFlop": 1,
       "maxTurns": 1024,
-      "maxDurationSeconds": 1200
+      "maxDurationSeconds": 1200,
+      "offerOnly": false
     },
     {
       "name": "gridnode-m6",
@@ -485,7 +487,8 @@
       "minEscrowFlop": 0.5,
       "recommendedEscrowFlop": 1,
       "maxTurns": 1024,
-      "maxDurationSeconds": 1200
+      "maxDurationSeconds": 1800,
+      "offerOnly": false
     },
     {
       "name": "rh-4090-8b",
@@ -2745,8 +2748,8 @@
       "operator": "gridnode-ops",
       "miner": "5CG6j9c7AZMwZTJ6dCmP2cBBEqtEwCL9eF5EwdFa9tmQp16N",
       "endpoint": "https://m12.gridnode-ops.net",
-      "model": "qwen/qwen3-4b",
-      "modelHash": "0xf2a08aee12ffc0695999ece482a09fc85dd3d6abed479ea7445533f42cc4da21",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
       "minEscrowFlop": 0.5,
       "recommendedEscrowFlop": 1.5,
       "maxTurns": 1024,
