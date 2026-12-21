@@ -2372,7 +2372,7 @@
       "maxDurationSeconds": 1200
     },
     {
-      "name": "pro-02",
+      "name": "pro-s08",
       "operator": "WonDwo",
       "miner": "5GeVBuys6RPFED34XjiF2brn4aE6Rphnxu6PVm5N25zysdWh",
       "endpoint": "https://ada-02.trenddddd.com",
@@ -4022,7 +4022,7 @@
       "name": "pro-s07",
       "operator": "WonDwo",
       "miner": "5EPLK39ykb8VQPu8WJh8X9geMd5bXBqj6nsuWgpvh4Zmday6",
-      "endpoint": "https://pro-s07-d.trenddddd.com:40063",
+      "endpoint": "https://pro-s07.trenddddd.com",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
       "minEscrowFlop": 1,
