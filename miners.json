@@ -2,7 +2,7 @@
   "network": "testnet",
   "updated_at": "2026-12-21T05:24:52Z",
   "indexer_url": "https://flopmesh.com",
-  "count": 404,
+  "count": 405,
   "miners": [
     {
       "name": "m01",
@@ -4852,6 +4852,18 @@
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
       "minEscrowFlop": 1.0,
       "recommendedEscrowFlop": 1.0,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 3600
+    },
+    {
+      "name": "youpd-miner02",
+      "operator": "youpd",
+      "miner": "5FJ4R1gbtGeE2UNgBVQBq3q7pmYirKumg9REAKANeqhi5pSv",
+      "endpoint": "https://flop-miner02.tailda78e3.ts.net",
+      "model": "qwen/qwen3-4b",
+      "modelHash": "0xf2a08aee12ffc0695999ece482a09fc85dd3d6abed479ea7445533f42cc4da21",
+      "minEscrowFlop": 0.5,
+      "recommendedEscrowFlop": 1,
       "maxTurns": 1024,
       "maxDurationSeconds": 3600
     }
