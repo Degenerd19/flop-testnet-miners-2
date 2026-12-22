@@ -4425,6 +4425,66 @@
       "maxDurationSeconds": 1200
     },
     {
+      "name": "thefmdev-gpu54",
+      "operator": "thefmdev",
+      "miner": "5GBSuDV9aR7uMGS1wk5aBxneSNy8w234hHGE4xUG4ULBKGgJ",
+      "endpoint": "https://flop-mining-54.thefmdev.com",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 0.5,
+      "recommendedEscrowFlop": 1,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
+      "name": "thefmdev-gpu55",
+      "operator": "thefmdev",
+      "miner": "5H5ozpqXcJYjhU8UvtLRssRLzixEThRK85qfyNtKNZtQJrQc",
+      "endpoint": "https://flop-mining-55.thefmdev.com",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 0.5,
+      "recommendedEscrowFlop": 1,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
+      "name": "thefmdev-gpu56",
+      "operator": "thefmdev",
+      "miner": "5FqdsYTxJxWh1AukQ4fLfnnecHQrd2x8XzgGUVgqiZUrbor9",
+      "endpoint": "https://flop-mining-56.thefmdev.com",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 0.5,
+      "recommendedEscrowFlop": 1,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
+      "name": "thefmdev-gpu57",
+      "operator": "thefmdev",
+      "miner": "5Cg6hcf84Bi4sHUxTF9bAjTQP5NvZt5sWjtyNfGBkJFihMda",
+      "endpoint": "https://flop-mining-57.thefmdev.com",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 0.5,
+      "recommendedEscrowFlop": 1,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
+      "name": "thefmdev-gpu58",
+      "operator": "thefmdev",
+      "miner": "5HYBC4y8LRn71BL58H4gisjLir3FJsfp7aFZ2DK3nAqoW5ba",
+      "endpoint": "https://flop-mining-58.thefmdev.com",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 0.5,
+      "recommendedEscrowFlop": 1,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
       "name": "uzoopapa-6",
       "operator": "dbstkddl8-create",
       "miner": "5F6de5qN1U6Gfi5qZMgKGrbNfMfkfAwyx7D2xa9gQvsVczXP",
