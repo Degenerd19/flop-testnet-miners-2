@@ -4198,7 +4198,7 @@
     },
     {
       "name": "miner-5d2aar",
-      "operator": "AuroroaX Labs",
+      "operator": "AuroraX Labs",
       "miner": "5D2AARCNQc63bHjzBkRGia7552RwkLCVdiGaykJDHY4emiuJ",
       "endpoint": "https://flop-tt-1.maro.dpdns.org",
       "model": "qwen/qwen3-14b",
@@ -4857,7 +4857,7 @@
     },
     {
       "name": "miner-5f9lmk",
-      "operator": "AuroroaX Labs",
+      "operator": "AuroraX Labs",
       "miner": "5F9LMKxv7Lv1PS3wdkRAPoY5vq5BE1x5tNmnLJxurC1oZacs",
       "endpoint": "https://flop-tun8.maro.dpdns.org",
       "model": "qwen/qwen3-8b",
