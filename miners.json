@@ -2348,16 +2348,16 @@
       "maxDurationSeconds": 1200
     },
     {
-      "name": "ada-01",
+      "name": "ctn-n09",
       "operator": "WonDwo",
-      "miner": "5DFXhphe81gqaorybS3iKA4VTVLFqBJvrs8QeGK52NXfm9JQ",
-      "endpoint": "https://ada-01.trenddddd.com",
+      "miner": "5GjBx7R1p1Mtp51xKJTgNjmvtA7LwVV7e7dZhB6TeiQFx8Um",
+      "endpoint": "https://ctn-n09.trenddddd.com",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
       "minEscrowFlop": 1,
       "recommendedEscrowFlop": 1,
       "maxTurns": 1024,
-      "maxDurationSeconds": 1200
+      "maxDurationSeconds": 2400
     },
     {
       "name": "pro-s08",
