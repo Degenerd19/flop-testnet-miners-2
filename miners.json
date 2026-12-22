@@ -4854,6 +4854,18 @@
       "recommendedEscrowFlop": 1.0,
       "maxTurns": 1024,
       "maxDurationSeconds": 3600
+    },
+    {
+      "name": "jshan94-3090",
+      "operator": "JSHan94",
+      "miner": "5Ci4FcqBDfLSjCZU1LeSYHQ1kWeof7y3ZYVqznnyRePEBBNN",
+      "endpoint": "https://flop-miner3.tail51cff8.ts.net",
+      "model": "qwen/qwen3-8b",
+      "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
+      "minEscrowFlop": 0.5,
+      "recommendedEscrowFlop": 1,
+      "maxTurns": 1,
+      "maxDurationSeconds": 1400
     }
   ],
   "updated": "2026-12-21T05:24:52Z",
