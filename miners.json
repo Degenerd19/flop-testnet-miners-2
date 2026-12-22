@@ -2,7 +2,7 @@
   "network": "testnet",
   "updated_at": "2026-12-21T05:24:52Z",
   "indexer_url": "https://flopmesh.com",
-  "count": 404,
+  "count": 405,
   "miners": [
     {
       "name": "m01",
@@ -4197,9 +4197,9 @@
       "maxDurationSeconds": 3600
     },
     {
-      "name": "miner-5hnj7y",
-      "operator": "fkw001",
-      "miner": "5HNj7yqd5wQ1th4xW5txSaaqn7T8gdNzHwLi5H57yjhJbf2j",
+      "name": "miner-5d2aar",
+      "operator": "AuroroaX Labs",
+      "miner": "5D2AARCNQc63bHjzBkRGia7552RwkLCVdiGaykJDHY4emiuJ",
       "endpoint": "https://flop-tt-1.maro.dpdns.org",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
@@ -4854,9 +4854,21 @@
       "recommendedEscrowFlop": 1.0,
       "maxTurns": 1024,
       "maxDurationSeconds": 3600
+    },
+    {
+      "name": "miner-5f9lmk",
+      "operator": "AuroroaX Labs",
+      "miner": "5F9LMKxv7Lv1PS3wdkRAPoY5vq5BE1x5tNmnLJxurC1oZacs",
+      "endpoint": "https://flop-tun8.maro.dpdns.org",
+      "model": "qwen/qwen3-8b",
+      "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
+      "minEscrowFlop": 0.3,
+      "recommendedEscrowFlop": 1,
+      "maxTurns": 16,
+      "maxDurationSeconds": 1200
     }
   ],
-  "updated": "2026-12-21T05:24:52Z",
+  "updated": "2026-12-22T06:30:24Z",
   "self_serve_status_checker": "https://flopmesh.com/check",
   "self_serve_status_api": "https://flopmesh.com/api/miner-status?q=<miner_ss58_or_operator>"
 }
