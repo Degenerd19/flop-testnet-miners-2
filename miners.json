@@ -401,18 +401,6 @@
       "maxDurationSeconds": 1200
     },
     {
-      "name": "AngusGrid-09",
-      "operator": "AngusGrid",
-      "miner": "5H9GY6pb8izHFKes3cpVQhJ6Afx7EF3MN4N4GMJn6fKtiGk3",
-      "endpoint": "https://miner9.anguschen.org",
-      "model": "qwen/qwen3-14b",
-      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 3,
-      "recommendedEscrowFlop": 9.9,
-      "maxTurns": 1024,
-      "maxDurationSeconds": 2400
-    },
-    {
       "name": "AngusGrid-10",
       "operator": "AngusGrid",
       "miner": "5EAbv17yhgez7BwDfkeCDGgFBrC8axh9hQhsLLPFda2wE3Cq",
@@ -513,6 +501,18 @@
       "operator": "AngusGrid",
       "miner": "5GNJHXPWFbUuJJgqYFryepuyXnHgABwJNvQFv5SimdyfEhes",
       "endpoint": "https://miner19.anguschen.org",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 3,
+      "recommendedEscrowFlop": 9.9,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 2400
+    },
+    {
+      "name": "AngusGrid-20",
+      "operator": "AngusGrid",
+      "miner": "5DXhQmKtnieWuQohZHp6hfByvG7Fcmj29m23oniLRLNi7B7Z",
+      "endpoint": "https://miner20.anguschen.org",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
       "minEscrowFlop": 3,
