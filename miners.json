@@ -2,7 +2,7 @@
   "network": "testnet",
   "updated_at": "2026-12-21T05:24:52Z",
   "indexer_url": "https://flopmesh.com",
-  "count": 404,
+  "count": 405,
   "miners": [
     {
       "name": "m01",
@@ -4638,6 +4638,18 @@
       "recommendedEscrowFlop": 9.9,
       "maxTurns": 1024,
       "maxDurationSeconds": 2400
+    },
+    {
+      "name": "babcoq-p12-l40s",
+      "operator": "villenavesebastien-sys",
+      "miner": "5DaGEckZ4CRZUnL97gZkVa9oLLoTjS1XV3x8wNXKPBZ4fqNt",
+      "endpoint": "https://p12.88-216-68-121.sslip.io",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 1.25,
+      "recommendedEscrowFlop": 9.9,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
     },
     {
       "name": "sunglee-h100-2",
