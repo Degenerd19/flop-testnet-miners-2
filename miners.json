@@ -2,7 +2,7 @@
   "network": "testnet",
   "updated_at": "2026-12-21T05:24:52Z",
   "indexer_url": "https://flopmesh.com",
-  "count": 406,
+  "count": 408,
   "miners": [
     {
       "name": "m01",
@@ -4137,6 +4137,20 @@
       "requireFreshOffer": true
     },
     {
+      "name": "pzgrid-pro6000-6",
+      "operator": "pzgridnode",
+      "miner": "5FgzH577iEDTtWh45oFNt85ZwJ6RGVVg96aiLGxASSCFTd7v",
+      "endpoint": "https://m6.pzgridnode.com",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 1.2,
+      "recommendedEscrowFlop": 4.2,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 3600,
+      "offerOnly": true,
+      "requireFreshOffer": true
+    },
+    {
       "name": "pzgrid-pro6000-7",
       "operator": "pzgridnode",
       "miner": "5DhHrdLS6v7vFsJsGdgD9du5oY5yE3E3uXqTyYNtmtjKiTui",
@@ -4155,6 +4169,20 @@
       "operator": "pzgridnode",
       "miner": "5GniQwFUrcEeGvH3tYGWH2cjnhdEg6hWipwR41pHNthv8MMG",
       "endpoint": "https://m8.pzgridnode.com",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 1.2,
+      "recommendedEscrowFlop": 4.2,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 3600,
+      "offerOnly": true,
+      "requireFreshOffer": true
+    },
+    {
+      "name": "pzgrid-pro6000-9",
+      "operator": "pzgridnode",
+      "miner": "5E9n4i7bMdnjxpwhjrk3CgMFkzCEv7X6SW1QTXRPw1CvCP65",
+      "endpoint": "https://m9.pzgridnode.com",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
       "minEscrowFlop": 1.2,
