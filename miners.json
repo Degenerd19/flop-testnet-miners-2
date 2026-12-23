@@ -4844,6 +4844,17 @@
       "maxDurationSeconds": 3600
     },
     {
+      "name": "marcus-m1",
+      "operator": "marcusm4ximus",
+      "miner": "5Cvv1nj8Cr55VxrZJXH14xZYTPCpvnyqjZVcHuo4CpfScfqd",
+      "endpoint": "https://m1.marcusm4ximus.xyz",
+      "model": "qwen/qwen3-8b",
+      "minEscrowFlop": 0.5,
+      "recommendedEscrowFlop": 1,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 3600
+    },
+    {
       "name": "flopturnriver-4",
       "operator": "FlopTurnRiver",
       "miner": "5ELhwoXeJk5Lh8AUv5N2AHqzq269LJron4uYAyUUwqtqmhYt",
