@@ -13,6 +13,18 @@
 - **Static Machine-Readable List:** [`miners.json`](miners.json)
 - **OpenAI `/v1/chat/completions` Local Proxy:** https://github.com/joachimber/flop-openai-router
 
+## List your GPUs
+
+You don't need a pull request for this: paste the addresses at **[flopmesh.com/check](https://flopmesh.com/check#list)**. Each GPU proves itself with its own signature. One that isn't online yet waits for up to 30 days and is added by itself once it answers.
+
+From a script:
+
+```sh
+curl https://flopmesh.com/api/list -d endpoint=https://gpu1.example.com -d "operator=Your name"
+```
+
+The GPU needs a public HTTPS address, and its wallet has to be calibrated on the chain. GPUs that sign up this way appear in the live directory (`https://flopmesh.com/api/miners?all=1`), not in `miners.json`. To correct or remove an entry, please open an issue.
+
 ## One Command (`@flop-labs/cli@0.11.0`)
 
 Always resolve `(miner, endpoint, model)` dynamically from `https://flopmesh.com/live` and pass `--max-flop 5.0` (which leaves headroom for `300x–600x` `nextFeeMultiplier` pre-dispatch fee holds on a `10.0 FLOP` daily grant):
